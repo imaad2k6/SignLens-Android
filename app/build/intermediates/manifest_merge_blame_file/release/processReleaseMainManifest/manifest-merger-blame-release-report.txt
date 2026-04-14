@@ -1,0 +1,189 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.signlens.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.CAMERA" />
+11-->C:\Users\Imaad\Downloads\sign\app\src\main\AndroidManifest.xml:4:5-65
+11-->C:\Users\Imaad\Downloads\sign\app\src\main\AndroidManifest.xml:4:22-62
+12
+13    <permission
+13-->[androidx.core:core:1.18.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\157f7acf9451d0f9cfc051328039e9c9\transformed\core-1.18.0\AndroidManifest.xml:22:5-24:47
+14        android:name="com.signlens.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.18.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\157f7acf9451d0f9cfc051328039e9c9\transformed\core-1.18.0\AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.18.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\157f7acf9451d0f9cfc051328039e9c9\transformed\core-1.18.0\AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.signlens.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.18.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\157f7acf9451d0f9cfc051328039e9c9\transformed\core-1.18.0\AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.18.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\157f7acf9451d0f9cfc051328039e9c9\transformed\core-1.18.0\AndroidManifest.xml:26:22-94
+18    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+18-->[androidx.media3:media3-common:1.9.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\e51b443b2388cb6c3107196d0fc7980b\transformed\media3-common-1.9.0\AndroidManifest.xml:22:5-79
+18-->[androidx.media3:media3-common:1.9.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\e51b443b2388cb6c3107196d0fc7980b\transformed\media3-common-1.9.0\AndroidManifest.xml:22:22-76
+19    <uses-permission android:name="android.permission.INTERNET" />
+19-->[com.google.android.datatransport:transport-backend-cct:3.1.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\ac8d5b96f5ac69cf56a8def90140e1dc\transformed\transport-backend-cct-3.1.0\AndroidManifest.xml:26:5-67
+19-->[com.google.android.datatransport:transport-backend-cct:3.1.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\ac8d5b96f5ac69cf56a8def90140e1dc\transformed\transport-backend-cct-3.1.0\AndroidManifest.xml:26:22-64
+20
+21    <application
+21-->C:\Users\Imaad\Downloads\sign\app\src\main\AndroidManifest.xml:6:5-19:19
+22        android:allowBackup="true"
+22-->C:\Users\Imaad\Downloads\sign\app\src\main\AndroidManifest.xml:7:9-35
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.18.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\157f7acf9451d0f9cfc051328039e9c9\transformed\core-1.18.0\AndroidManifest.xml:28:18-86
+24        android:extractNativeLibs="false"
+25        android:label="SignLens"
+25-->C:\Users\Imaad\Downloads\sign\app\src\main\AndroidManifest.xml:8:9-33
+26        android:supportsRtl="true"
+26-->C:\Users\Imaad\Downloads\sign\app\src\main\AndroidManifest.xml:9:9-35
+27        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+27-->C:\Users\Imaad\Downloads\sign\app\src\main\AndroidManifest.xml:10:9-72
+28        <activity
+28-->C:\Users\Imaad\Downloads\sign\app\src\main\AndroidManifest.xml:11:9-18:20
+29            android:name="com.signlens.app.MainActivity"
+29-->C:\Users\Imaad\Downloads\sign\app\src\main\AndroidManifest.xml:12:13-41
+30            android:exported="true" >
+30-->C:\Users\Imaad\Downloads\sign\app\src\main\AndroidManifest.xml:13:13-36
+31            <intent-filter>
+31-->C:\Users\Imaad\Downloads\sign\app\src\main\AndroidManifest.xml:14:13-17:29
+32                <action android:name="android.intent.action.MAIN" />
+32-->C:\Users\Imaad\Downloads\sign\app\src\main\AndroidManifest.xml:15:17-69
+32-->C:\Users\Imaad\Downloads\sign\app\src\main\AndroidManifest.xml:15:25-66
+33
+34                <category android:name="android.intent.category.LAUNCHER" />
+34-->C:\Users\Imaad\Downloads\sign\app\src\main\AndroidManifest.xml:16:17-77
+34-->C:\Users\Imaad\Downloads\sign\app\src\main\AndroidManifest.xml:16:27-74
+35            </intent-filter>
+36        </activity>
+37
+38        <service
+38-->[androidx.camera:camera-camera2:1.6.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\8406322e7ca8aa3cbe4c98d952a375b3\transformed\camera-camera2-1.6.0\AndroidManifest.xml:24:9-33:19
+39            android:name="androidx.camera.core.impl.MetadataHolderService"
+39-->[androidx.camera:camera-camera2:1.6.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\8406322e7ca8aa3cbe4c98d952a375b3\transformed\camera-camera2-1.6.0\AndroidManifest.xml:25:13-75
+40            android:enabled="false"
+40-->[androidx.camera:camera-camera2:1.6.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\8406322e7ca8aa3cbe4c98d952a375b3\transformed\camera-camera2-1.6.0\AndroidManifest.xml:26:13-36
+41            android:exported="false" >
+41-->[androidx.camera:camera-camera2:1.6.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\8406322e7ca8aa3cbe4c98d952a375b3\transformed\camera-camera2-1.6.0\AndroidManifest.xml:27:13-37
+42            <meta-data
+42-->[androidx.camera:camera-camera2:1.6.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\8406322e7ca8aa3cbe4c98d952a375b3\transformed\camera-camera2-1.6.0\AndroidManifest.xml:30:13-32:89
+43                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+43-->[androidx.camera:camera-camera2:1.6.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\8406322e7ca8aa3cbe4c98d952a375b3\transformed\camera-camera2-1.6.0\AndroidManifest.xml:31:17-103
+44                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+44-->[androidx.camera:camera-camera2:1.6.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\8406322e7ca8aa3cbe4c98d952a375b3\transformed\camera-camera2-1.6.0\AndroidManifest.xml:32:17-86
+45        </service>
+46
+47        <uses-library
+47-->[androidx.window:window:1.5.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\0a02b7f893ff6df4e7a06437db0ff545\transformed\window-1.5.0\AndroidManifest.xml:23:9-25:40
+48            android:name="androidx.window.extensions"
+48-->[androidx.window:window:1.5.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\0a02b7f893ff6df4e7a06437db0ff545\transformed\window-1.5.0\AndroidManifest.xml:24:13-54
+49            android:required="false" />
+49-->[androidx.window:window:1.5.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\0a02b7f893ff6df4e7a06437db0ff545\transformed\window-1.5.0\AndroidManifest.xml:25:13-37
+50        <uses-library
+50-->[androidx.window:window:1.5.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\0a02b7f893ff6df4e7a06437db0ff545\transformed\window-1.5.0\AndroidManifest.xml:26:9-28:40
+51            android:name="androidx.window.sidecar"
+51-->[androidx.window:window:1.5.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\0a02b7f893ff6df4e7a06437db0ff545\transformed\window-1.5.0\AndroidManifest.xml:27:13-51
+52            android:required="false" />
+52-->[androidx.window:window:1.5.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\0a02b7f893ff6df4e7a06437db0ff545\transformed\window-1.5.0\AndroidManifest.xml:28:13-37
+53
+54        <provider
+54-->[androidx.emoji2:emoji2:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\33144017cd2f482f8edd471102aadd4c\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+55            android:name="androidx.startup.InitializationProvider"
+55-->[androidx.emoji2:emoji2:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\33144017cd2f482f8edd471102aadd4c\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+56            android:authorities="com.signlens.app.androidx-startup"
+56-->[androidx.emoji2:emoji2:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\33144017cd2f482f8edd471102aadd4c\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+57            android:exported="false" >
+57-->[androidx.emoji2:emoji2:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\33144017cd2f482f8edd471102aadd4c\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+58            <meta-data
+58-->[androidx.emoji2:emoji2:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\33144017cd2f482f8edd471102aadd4c\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+59                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+59-->[androidx.emoji2:emoji2:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\33144017cd2f482f8edd471102aadd4c\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+60                android:value="androidx.startup" />
+60-->[androidx.emoji2:emoji2:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\33144017cd2f482f8edd471102aadd4c\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+61            <meta-data
+61-->[androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\58d3e2b0808d6334e075846e1e5bb9b1\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:29:13-31:52
+62                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+62-->[androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\58d3e2b0808d6334e075846e1e5bb9b1\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:30:17-78
+63                android:value="androidx.startup" />
+63-->[androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\58d3e2b0808d6334e075846e1e5bb9b1\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:31:17-49
+64            <meta-data
+64-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+65                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+65-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+66                android:value="androidx.startup" />
+66-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+67        </provider>
+68
+69        <receiver
+69-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+70            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+70-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+71            android:directBootAware="false"
+71-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+72            android:enabled="true"
+72-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+73            android:exported="true"
+73-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+74            android:permission="android.permission.DUMP" >
+74-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+75            <intent-filter>
+75-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+76                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+76-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+76-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+77            </intent-filter>
+78            <intent-filter>
+78-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+79                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+79-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+79-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+80            </intent-filter>
+81            <intent-filter>
+81-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+82                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+82-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+82-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+83            </intent-filter>
+84            <intent-filter>
+84-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+85                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+85-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+85-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\eea98816fb538faaaadf997722427ca3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+86            </intent-filter>
+87        </receiver>
+88
+89        <service
+89-->[com.google.android.datatransport:transport-backend-cct:3.1.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\ac8d5b96f5ac69cf56a8def90140e1dc\transformed\transport-backend-cct-3.1.0\AndroidManifest.xml:29:9-35:19
+90            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+90-->[com.google.android.datatransport:transport-backend-cct:3.1.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\ac8d5b96f5ac69cf56a8def90140e1dc\transformed\transport-backend-cct-3.1.0\AndroidManifest.xml:30:13-103
+91            android:exported="false" >
+91-->[com.google.android.datatransport:transport-backend-cct:3.1.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\ac8d5b96f5ac69cf56a8def90140e1dc\transformed\transport-backend-cct-3.1.0\AndroidManifest.xml:31:13-37
+92            <meta-data
+92-->[com.google.android.datatransport:transport-backend-cct:3.1.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\ac8d5b96f5ac69cf56a8def90140e1dc\transformed\transport-backend-cct-3.1.0\AndroidManifest.xml:32:13-34:39
+93                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+93-->[com.google.android.datatransport:transport-backend-cct:3.1.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\ac8d5b96f5ac69cf56a8def90140e1dc\transformed\transport-backend-cct-3.1.0\AndroidManifest.xml:33:17-94
+94                android:value="cct" />
+94-->[com.google.android.datatransport:transport-backend-cct:3.1.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\ac8d5b96f5ac69cf56a8def90140e1dc\transformed\transport-backend-cct-3.1.0\AndroidManifest.xml:34:17-36
+95        </service>
+96        <service
+96-->[com.google.android.datatransport:transport-runtime:3.1.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\3f881e8b4f91f606459dccb922560e9c\transformed\transport-runtime-3.1.0\AndroidManifest.xml:26:9-30:19
+97            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+97-->[com.google.android.datatransport:transport-runtime:3.1.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\3f881e8b4f91f606459dccb922560e9c\transformed\transport-runtime-3.1.0\AndroidManifest.xml:27:13-117
+98            android:exported="false"
+98-->[com.google.android.datatransport:transport-runtime:3.1.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\3f881e8b4f91f606459dccb922560e9c\transformed\transport-runtime-3.1.0\AndroidManifest.xml:28:13-37
+99            android:permission="android.permission.BIND_JOB_SERVICE" >
+99-->[com.google.android.datatransport:transport-runtime:3.1.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\3f881e8b4f91f606459dccb922560e9c\transformed\transport-runtime-3.1.0\AndroidManifest.xml:29:13-69
+100        </service>
+101
+102        <receiver
+102-->[com.google.android.datatransport:transport-runtime:3.1.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\3f881e8b4f91f606459dccb922560e9c\transformed\transport-runtime-3.1.0\AndroidManifest.xml:32:9-34:40
+103            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+103-->[com.google.android.datatransport:transport-runtime:3.1.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\3f881e8b4f91f606459dccb922560e9c\transformed\transport-runtime-3.1.0\AndroidManifest.xml:33:13-132
+104            android:exported="false" />
+104-->[com.google.android.datatransport:transport-runtime:3.1.0] C:\Users\Imaad\.gradle\caches\8.11.1\transforms\3f881e8b4f91f606459dccb922560e9c\transformed\transport-runtime-3.1.0\AndroidManifest.xml:34:13-37
+105    </application>
+106
+107</manifest>

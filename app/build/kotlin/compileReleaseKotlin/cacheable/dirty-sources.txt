@@ -1,0 +1,11 @@
+C:\Users\Imaad\Downloads\sign\app\src\main\java\com\signlens\app\speech\TtsSpeaker.kt
+C:\Users\Imaad\Downloads\sign\app\src\main\java\com\signlens\app\ui\theme\Theme.kt
+C:\Users\Imaad\Downloads\sign\app\src\main\java\com\signlens\app\camera\HandLandmarkerHelper.kt
+C:\Users\Imaad\Downloads\sign\app\src\main\java\com\signlens\app\MainActivity.kt
+C:\Users\Imaad\Downloads\sign\app\src\main\java\com\signlens\app\ui\theme\Color.kt
+C:\Users\Imaad\Downloads\sign\app\src\main\java\com\signlens\app\viewmodel\SignLensViewModel.kt
+C:\Users\Imaad\Downloads\sign\app\src\main\java\com\signlens\app\camera\RecognitionAnalyzer.kt
+C:\Users\Imaad\Downloads\sign\app\src\main\java\com\signlens\app\ui\theme\Type.kt
+C:\Users\Imaad\Downloads\sign\app\src\main\java\com\signlens\app\model\RecognitionResult.kt
+C:\Users\Imaad\Downloads\sign\app\src\main\java\com\signlens\app\ml\HeuristicSignPredictor.kt
+C:\Users\Imaad\Downloads\sign\app\src\main\java\com\signlens\app\model\SignLensUiState.kt
